@@ -30,4 +30,4 @@ Tools -- Wazuh, Splunk, Terraform, Ansible, Python, Powershell, Terminal, Bash
 
 - This link showcases system log analysis activities: https://github.com/Chybasil/SOC-ANALYST
 
-<span style="background-color: blue; color:">Connect with me on LinkedIn https://www.linkedin.com/in/chineduonwodo/</span>
+<mark>Connect with me on LinkedIn https://www.linkedin.com/in/chineduonwodo/</mark>
