@@ -29,3 +29,4 @@ Tools -- Wazuh, Splunk, Terraform, Ansible, Python, Powershell, Terminal, Bash
 - This link showcases lab activities: https://github.com/Chybasil/SOC-Home-Lab
 
 - This link showcases system log analysis activities: https://github.com/Chybasil/SOC-ANALYST
+<span style="background-color: green; color: white;>This is me</span>
